@@ -1,9 +1,13 @@
 {
-  "packageName": "@ankhorage/kubernetes",
+  "packageName": "Ankhorage Kubernetes",
   "packageId": "@ankhorage/kubernetes",
-  "description": "Shared Kubernetes workload driver for provider-neutral Ankhorage infrastructure.",
-  "collaborators": null,
-  "donation": null,
+  "description": "Provides deterministic Kubernetes workload projection and reconciliation behind an authenticated Kubernetes API boundary.",
+  "purpose": "Share standard Kubernetes workload lifecycle behavior across runtime adapters without making Kubernetes itself a selectable provider.",
+  "productDocumentation": null,
+  "collaborators": true,
+  "donation": {
+    "account": "ankhorage"
+  },
   "badges": [
     {
       "id": "license",
@@ -14,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v0.8.2",
+      "value": "v0.9.1",
       "color": "cb3837"
     },
     {
@@ -50,21 +54,23 @@
     {
       "id": "tests",
       "label": "tests",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "6f42c1"
     },
     {
       "id": "docs",
-      "label": "docs",
-      "value": "paradox",
-      "color": "0f766e"
+      "label": "paradox",
+      "value": "canonical",
+      "color": "0a7f3f"
     }
   ],
-  "usage": null,
-  "readmeUsageDescription": null,
-  "readmeUsage": [],
-  "readmeCli": null,
-  "readmeConfig": null,
+  "usage": {
+    "packageName": "@ankhorage/kubernetes",
+    "command": null
+  },
+  "usageEntries": [],
+  "exampleCount": 1,
+  "findings": [],
   "config": null,
   "entrypoints": ["src/index.ts"],
   "modules": [
@@ -541,9 +547,11 @@
   "exports": [
     {
       "name": "createKubectlKubernetesApi",
+      "title": null,
       "description": "Create a concrete Kubernetes API backed by an authenticated kubectl context.\n\nCommands are executed as argv arrays without a shell. Secret manifests are supplied only on\nstandard input and are never included in errors or observations.",
       "isReadme": true,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "function",
       "modulePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
       "sourceLocation": {
@@ -573,9 +581,11 @@
     },
     {
       "name": "createKubernetesDriver",
+      "title": null,
       "description": "Create the shared Kubernetes workload driver entrypoint.\n\nKubernetes is an implementation dependency for runtime adapters, not a selectable Infra\nprovider. The supplied API port is already authenticated cluster access; the driver adds only\nstandard Kubernetes workload projection and lifecycle semantics.",
       "isReadme": true,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "function",
       "modulePath": "src/features/workload-reconciliation/composition/createKubernetesDriver.ts",
       "sourceLocation": {
@@ -605,9 +615,11 @@
     },
     {
       "name": "KubectlKubernetesApi",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "src/types/kubectl.ts",
       "sourceLocation": {
@@ -623,9 +635,11 @@
     },
     {
       "name": "KubectlKubernetesApiOptions",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubectl.ts",
       "sourceLocation": {
@@ -677,9 +691,11 @@
     },
     {
       "name": "KubernetesApi",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -736,9 +752,11 @@
     },
     {
       "name": "KubernetesCommandRequest",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubectl.ts",
       "sourceLocation": {
@@ -783,9 +801,11 @@
     },
     {
       "name": "KubernetesCommandResult",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubectl.ts",
       "sourceLocation": {
@@ -823,9 +843,11 @@
     },
     {
       "name": "KubernetesCommandRunner",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubectl.ts",
       "sourceLocation": {
@@ -849,9 +871,11 @@
     },
     {
       "name": "KubernetesDesiredResource",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -882,9 +906,11 @@
     },
     {
       "name": "KubernetesDriver",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesDriver.ts",
       "sourceLocation": {
@@ -957,9 +983,11 @@
     },
     {
       "name": "KubernetesDriverOptions",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesDriver.ts",
       "sourceLocation": {
@@ -990,9 +1018,11 @@
     },
     {
       "name": "KubernetesDriverRequest",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesDriver.ts",
       "sourceLocation": {
@@ -1028,7 +1058,7 @@
         {
           "name": "ownerAdapter",
           "kind": "property",
-          "type": "\"local\" | \"hetzner\" | \"minikube\" | \"k3s\" | \"docker-compose\" | \"supabase\" | \"cerbos\" | \"r2\" | \"supabase-vault\"",
+          "type": "\"local\" | \"hetzner\" | \"ec2\" | \"minikube\" | \"k3s\" | \"docker-compose\" | \"supabase\" | \"neon\" | \"neo4j\" | \"neptune\" | \"hydradb\" | \"cerbos\" | \"r2\" | \"s3\" | \"supabase-vault\"",
           "required": true,
           "description": null
         },
@@ -1044,9 +1074,11 @@
     },
     {
       "name": "KubernetesOwnershipQuery",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1084,9 +1116,11 @@
     },
     {
       "name": "KubernetesPrivilegedReference",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1102,9 +1136,11 @@
     },
     {
       "name": "KubernetesProjection",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1135,9 +1171,11 @@
     },
     {
       "name": "KubernetesResource",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1196,9 +1234,11 @@
     },
     {
       "name": "KubernetesResourceMetadata",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1243,9 +1283,11 @@
     },
     {
       "name": "KubernetesResourceObservation",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1283,9 +1325,11 @@
     },
     {
       "name": "KubernetesResourceReference",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1330,9 +1374,11 @@
     },
     {
       "name": "KubernetesSecretBinding",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1370,9 +1416,11 @@
     },
     {
       "name": "KubernetesSecretValueSegment",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "src/types/kubernetesResources.ts",
       "sourceLocation": {
@@ -1388,9 +1436,11 @@
     },
     {
       "name": "projectKubernetesResourcesAsync",
+      "title": null,
       "description": "Project portable workload desired state into deterministic standard Kubernetes resources.\n\nResolved secret values are deliberately absent. The projection carries only references for\nruntime materialization immediately before apply.",
       "isReadme": true,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "function",
       "modulePath": "src/features/workload-reconciliation/application/use-cases/projectKubernetesResourcesAsync.ts",
       "sourceLocation": {
@@ -1424,6 +1474,8 @@
     {
       "name": "createKubectlKubernetesApi",
       "description": "Create a concrete Kubernetes API backed by an authenticated kubectl context.\n\nCommands are executed as argv arrays without a shell. Secret manifests are supplied only on\nstandard input and are never included in errors or observations.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 41,
@@ -1433,6 +1485,8 @@
     {
       "name": "createCommand",
       "description": "Bind an executable and exact kubeconfig context to every kubectl invocation.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 81,
@@ -1442,6 +1496,8 @@
     {
       "name": "listOwnedAsync",
       "description": "List only resources selected by the driver's namespace and ownership labels.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 98,
@@ -1451,6 +1507,8 @@
     {
       "name": "applyAsync",
       "description": "Apply one exact resource through standard input so values never enter argv.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 135,
@@ -1460,6 +1518,8 @@
     {
       "name": "deleteAsync",
       "description": "Delete one exact resource identity and tolerate an already absent resource.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 148,
@@ -1469,6 +1529,8 @@
     {
       "name": "observeAsync",
       "description": "Read one live resource and map its standard readiness and public endpoint state.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 166,
@@ -1478,6 +1540,8 @@
     {
       "name": "waitUntilReadyAsync",
       "description": "Poll live resource state until ready, persistent failure or timeout.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 188,
@@ -1487,6 +1551,8 @@
     {
       "name": "pollReadinessAsync",
       "description": "Poll one resource while preserving a bounded CrashLoopBackOff recovery window.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 207,
@@ -1496,6 +1562,8 @@
     {
       "name": "ensureSuccess",
       "description": "Throw a sanitized failure that never includes stdin, stdout or stderr content.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 253,
@@ -1505,6 +1573,8 @@
     {
       "name": "signalOption",
       "description": "Build an optional signal bag without assigning undefined.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 258,
@@ -1514,6 +1584,8 @@
     {
       "name": "delayAsync",
       "description": "Wait between API observations and abort promptly when requested.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 263,
@@ -1523,6 +1595,8 @@
     {
       "name": "onAbort",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 270,
@@ -1532,6 +1606,8 @@
     {
       "name": "abortError",
       "description": "Normalize an AbortSignal reason to an Error for predictable rejection handling.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
         "line": 283,
@@ -1541,6 +1617,8 @@
     {
       "name": "createSubprocessKubernetesCommandRunner",
       "description": "Create the concrete shell-free subprocess boundary used by kubectl operations.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createSubprocessKubernetesCommandRunner.ts",
         "line": 10,
@@ -1550,6 +1628,8 @@
     {
       "name": "runAsync",
       "description": "Execute one argv-safe command while keeping standard input out of diagnostics.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/createSubprocessKubernetesCommandRunner.ts",
         "line": 15,
@@ -1559,6 +1639,8 @@
     {
       "name": "parseKubectlResourceList",
       "description": "Parse a kubectl list response into comparison-safe desired resource shapes.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 9,
@@ -1568,6 +1650,8 @@
     {
       "name": "parseOptionalKubectlResource",
       "description": "Parse an optional single-resource response.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 17,
@@ -1577,6 +1661,8 @@
     {
       "name": "parseKubectlJsonRecord",
       "description": "Parse one JSON object returned by kubectl.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 22,
@@ -1586,6 +1672,8 @@
     {
       "name": "observeKubectlResource",
       "description": "Map standard Kubernetes status fields without exposing Secret data.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 33,
@@ -1595,6 +1683,8 @@
     {
       "name": "labelsInclude",
       "description": "Match a required subset of labels without dynamic object-property access.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 58,
@@ -1604,6 +1694,8 @@
     {
       "name": "observeDeployment",
       "description": "Map Deployment replicas, generation and terminal rollout conditions to readiness.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 70,
@@ -1613,6 +1705,8 @@
     {
       "name": "parseComparisonResource",
       "description": "Prefer kubectl's exact last-applied shape to avoid server-default drift during planning.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 90,
@@ -1622,6 +1716,8 @@
     {
       "name": "readLastApplied",
       "description": "Read kubectl's comparison annotation before stripping bookkeeping metadata.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 101,
@@ -1631,6 +1727,8 @@
     {
       "name": "parseResource",
       "description": "Parse the generic resource fields owned by the shared Kubernetes driver.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 111,
@@ -1640,6 +1738,8 @@
     {
       "name": "readDeploymentFailure",
       "description": "Read one terminal Deployment condition without exposing provider-controlled messages.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 134,
@@ -1649,6 +1749,8 @@
     {
       "name": "readPublicOutputs",
       "description": "Read only endpoint values that Kubernetes explicitly exposes as public routing state.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 155,
@@ -1658,6 +1760,8 @@
     {
       "name": "withOutputs",
       "description": "Add optional public outputs and sanitized detail to a resource observation.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 176,
@@ -1667,6 +1771,8 @@
     {
       "name": "withoutLastApplied",
       "description": "Remove kubectl's bookkeeping annotation from driver-owned comparison metadata.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 189,
@@ -1676,6 +1782,8 @@
     {
       "name": "isRecord",
       "description": "Narrow an unknown value to a plain record.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 198,
@@ -1685,6 +1793,8 @@
     {
       "name": "isUnknownArray",
       "description": "Narrow an unknown value to an array whose entries remain unknown.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 203,
@@ -1694,6 +1804,8 @@
     {
       "name": "getValue",
       "description": "Read a property through entry iteration to avoid trusting dynamic object prototypes.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 208,
@@ -1703,6 +1815,8 @@
     {
       "name": "readString",
       "description": "Read one required string field.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 215,
@@ -1712,6 +1826,8 @@
     {
       "name": "optionalString",
       "description": "Read one optional string field.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 224,
@@ -1721,6 +1837,8 @@
     {
       "name": "readRecord",
       "description": "Read one required record field.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 235,
@@ -1730,6 +1848,8 @@
     {
       "name": "optionalRecord",
       "description": "Read one optional record field.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 245,
@@ -1739,6 +1859,8 @@
     {
       "name": "readNumber",
       "description": "Read one optional finite number field.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 256,
@@ -1748,6 +1870,8 @@
     {
       "name": "optionalStringRecord",
       "description": "Read one optional string record field.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 265,
@@ -1757,6 +1881,8 @@
     {
       "name": "getStringValue",
       "description": "Read a string value from a validated string record.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/kubectlResource.ts",
         "line": 283,
@@ -1766,6 +1892,8 @@
     {
       "name": "observeKubectlDeploymentPodFailureAsync",
       "description": "Inspect Pods belonging to one pending Deployment for actionable startup failures.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/observeKubectlDeploymentPodFailureAsync.ts",
         "line": 46,
@@ -1775,6 +1903,8 @@
     {
       "name": "parseDeploymentPodFailure",
       "description": "Parse only sanitized Pod identity, phase and waiting-reason fields.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/observeKubectlDeploymentPodFailureAsync.ts",
         "line": 68,
@@ -1784,6 +1914,8 @@
     {
       "name": "parsePodFailureLine",
       "description": "Map one sanitized Pod status line to a readiness failure when applicable.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/adapters/observeKubectlDeploymentPodFailureAsync.ts",
         "line": 76,
@@ -1793,6 +1925,8 @@
     {
       "name": "createKubernetesController",
       "description": "Create the standard Kubernetes workload controller and pod template.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 17,
@@ -1802,6 +1936,8 @@
     {
       "name": "createInitContainers",
       "description": "Seed explicitly opted-in persistent volumes from the workload image before startup.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 75,
@@ -1811,6 +1947,8 @@
     {
       "name": "createContainer",
       "description": "Create the portable container projection.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 102,
@@ -1820,6 +1958,8 @@
     {
       "name": "createEnvironment",
       "description": "Create literal and secret-backed environment entries.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 131,
@@ -1829,6 +1969,8 @@
     {
       "name": "createResources",
       "description": "Create Kubernetes request quantities from portable workload resources.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 145,
@@ -1838,6 +1980,8 @@
     {
       "name": "createProbe",
       "description": "Project portable health intent into Kubernetes probe fields.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 157,
@@ -1847,6 +1991,8 @@
     {
       "name": "createVolumes",
       "description": "Create pod volumes for files and persistence.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 171,
@@ -1856,6 +2002,8 @@
     {
       "name": "createVolumeMounts",
       "description": "Create exact file and persistence mount points.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 193,
@@ -1865,6 +2013,8 @@
     {
       "name": "isEnvironmentSecret",
       "description": "Narrow a secret target to an environment entry.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 220,
@@ -1874,6 +2024,8 @@
     {
       "name": "isFileSecret",
       "description": "Narrow a secret target to a mounted file.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesController.ts",
         "line": 227,
@@ -1883,6 +2035,8 @@
     {
       "name": "createKubernetesExposure",
       "description": "Create Services and optional Ingress from portable port and exposure intent.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesExposure.ts",
         "line": 13,
@@ -1892,6 +2046,8 @@
     {
       "name": "createService",
       "description": "Create the stable service boundary for declared workload ports.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesExposure.ts",
         "line": 31,
@@ -1901,6 +2057,8 @@
     {
       "name": "createServicePort",
       "description": "Project one generic port into a Service port.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesExposure.ts",
         "line": 63,
@@ -1910,6 +2068,8 @@
     {
       "name": "createIngress",
       "description": "Create ingress only when public hostname intent and a TCP port both exist.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesExposure.ts",
         "line": 76,
@@ -1919,6 +2079,8 @@
     {
       "name": "createKubernetesPrerequisites",
       "description": "Create config, secret and persistent-volume prerequisites in dependency order.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesPrerequisites.ts",
         "line": 14,
@@ -1928,6 +2090,8 @@
     {
       "name": "createConfigMap",
       "description": "Create portable file configuration without secret content.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesPrerequisites.ts",
         "line": 55,
@@ -1937,6 +2101,8 @@
     {
       "name": "createSecret",
       "description": "Create a value-free Secret skeleton plus runtime-only materialization bindings.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesPrerequisites.ts",
         "line": 81,
@@ -1946,6 +2112,8 @@
     {
       "name": "createPersistentVolumeClaim",
       "description": "Create one persistent volume claim from portable capacity and retention intent.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/createKubernetesPrerequisites.ts",
         "line": 117,
@@ -1955,6 +2123,8 @@
     {
       "name": "getKubernetesOutputsAsync",
       "description": "Read safe public outputs exposed by Infra-owned Kubernetes resources.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/getKubernetesOutputsAsync.ts",
         "line": 12,
@@ -1964,6 +2134,8 @@
     {
       "name": "getKubernetesStatusAsync",
       "description": "Read provider-neutral status for every safely identified Infra-owned resource.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/getKubernetesStatusAsync.ts",
         "line": 12,
@@ -1973,6 +2145,8 @@
     {
       "name": "materializeKubernetesSecretsAsync",
       "description": "Resolve referenced secrets into ephemeral Kubernetes apply resources.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/materializeKubernetesSecretsAsync.ts",
         "line": 12,
@@ -1982,6 +2156,8 @@
     {
       "name": "materializeSegmentsAsync",
       "description": "Materialize and concatenate one ordered secret-backed value.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/materializeKubernetesSecretsAsync.ts",
         "line": 47,
@@ -1991,6 +2167,8 @@
     {
       "name": "resolveCredentialValueAsync",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/materializeKubernetesSecretsAsync.ts",
         "line": 67,
@@ -2000,6 +2178,8 @@
     {
       "name": "planKubernetesResourcesAsync",
       "description": "Produce a side-effect-free Kubernetes reconciliation plan.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/planKubernetesResourcesAsync.ts",
         "line": 10,
@@ -2009,6 +2189,8 @@
     {
       "name": "prepareKubernetesChangesAsync",
       "description": "Prepare deterministic create, update, no-op, retain and stale-delete changes.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/prepareKubernetesChangesAsync.ts",
         "line": 23,
@@ -2018,6 +2200,8 @@
     {
       "name": "createDesiredChanges",
       "description": "Compare desired resources against the observed resource map.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/prepareKubernetesChangesAsync.ts",
         "line": 53,
@@ -2027,6 +2211,8 @@
     {
       "name": "createStaleChanges",
       "description": "Identify obsolete owned resources without admitting malformed ownership metadata.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/prepareKubernetesChangesAsync.ts",
         "line": 80,
@@ -2036,6 +2222,8 @@
     {
       "name": "createAction",
       "description": "Create one non-secret plan action.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/prepareKubernetesChangesAsync.ts",
         "line": 99,
@@ -2045,6 +2233,8 @@
     {
       "name": "projectKubernetesResourcesAsync",
       "description": "Project portable workload desired state into deterministic standard Kubernetes resources.\n\nResolved secret values are deliberately absent. The projection carries only references for\nruntime materialization immediately before apply.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/projectKubernetesResourcesAsync.ts",
         "line": 23,
@@ -2054,6 +2244,8 @@
     {
       "name": "createNamespace",
       "description": "Create the environment namespace before all namespaced resources.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/projectKubernetesResourcesAsync.ts",
         "line": 58,
@@ -2063,6 +2255,8 @@
     {
       "name": "projectKubernetesWorkload",
       "description": "Project one workload while retaining dependency-first resource ordering.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/projectKubernetesWorkload.ts",
         "line": 16,
@@ -2072,6 +2266,8 @@
     {
       "name": "reconcileKubernetesResourcesAsync",
       "description": "Apply desired changes dependency-first and prune only obsolete, non-persistent Infra resources.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/reconcileKubernetesResourcesAsync.ts",
         "line": 27,
@@ -2081,6 +2277,8 @@
     {
       "name": "applyKubernetesChangesAsync",
       "description": "Apply prepared changes while enforcing readiness-relevant dependency gates.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/reconcileKubernetesResourcesAsync.ts",
         "line": 72,
@@ -2090,6 +2288,8 @@
     {
       "name": "waitForDependenciesAsync",
       "description": "Wait for readiness-relevant dependencies before applying one desired Kubernetes resource.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/reconcileKubernetesResourcesAsync.ts",
         "line": 112,
@@ -2099,6 +2299,8 @@
     {
       "name": "waitForDependencyAsync",
       "description": "Wait for one dependency within the reconciliation pass shared readiness deadline.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/reconcileKubernetesResourcesAsync.ts",
         "line": 133,
@@ -2108,6 +2310,8 @@
     {
       "name": "createDependencyReadinessDiagnostic",
       "description": "Create an actionable diagnostic for a dependency that did not become ready.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/reconcileKubernetesResourcesAsync.ts",
         "line": 153,
@@ -2117,6 +2321,8 @@
     {
       "name": "createReconcileFailure",
       "description": "Create the generic failure returned when reconciliation throws unexpectedly.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/reconcileKubernetesResourcesAsync.ts",
         "line": 167,
@@ -2126,6 +2332,8 @@
     {
       "name": "removeKubernetesResourcesAsync",
       "description": "Remove owned resources in reverse dependency order while enforcing persistence authorization.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/removeKubernetesResourcesAsync.ts",
         "line": 19,
@@ -2135,6 +2343,8 @@
     {
       "name": "performRemovalAsync",
       "description": "Execute the already-confirmed removal against the narrow owned-resource selector.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/removeKubernetesResourcesAsync.ts",
         "line": 55,
@@ -2144,6 +2354,8 @@
     {
       "name": "isConfirmed",
       "description": "Confirm request identity at both destroy boundaries.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/removeKubernetesResourcesAsync.ts",
         "line": 78,
@@ -2153,6 +2365,8 @@
     {
       "name": "canDelete",
       "description": "Delete persistent data only when the exact resource has explicit deletion authorization.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/removeKubernetesResourcesAsync.ts",
         "line": 88,
@@ -2162,6 +2376,8 @@
     {
       "name": "identitiesEqual",
       "description": "Compare canonical resource identities without object-reference assumptions.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/removeKubernetesResourcesAsync.ts",
         "line": 99,
@@ -2171,6 +2387,8 @@
     {
       "name": "resolveKubernetesWorkloadValues",
       "description": "Resolve public outputs while retaining privileged workload values as secret references.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/resolveKubernetesWorkloadValues.ts",
         "line": 18,
@@ -2180,6 +2398,8 @@
     {
       "name": "assignValue",
       "description": "Assign one portable value without resolving privileged content.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/resolveKubernetesWorkloadValues.ts",
         "line": 60,
@@ -2189,6 +2409,8 @@
     {
       "name": "resolveSegment",
       "description": "Resolve one scalar segment without materializing privileged content.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/resolveKubernetesWorkloadValues.ts",
         "line": 86,
@@ -2198,6 +2420,8 @@
     {
       "name": "validateKubernetesWorkloads",
       "description": "Validate portable invariants required for deterministic Kubernetes projection.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/validateKubernetesWorkloads.ts",
         "line": 4,
@@ -2207,6 +2431,8 @@
     {
       "name": "waitForKubernetesReadinessAsync",
       "description": "Wait dependency-first for required Kubernetes resources to report ready.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/waitForKubernetesReadinessAsync.ts",
         "line": 19,
@@ -2216,6 +2442,8 @@
     {
       "name": "waitForDesiredResourceAsync",
       "description": "Wait for one resource within the remaining shared readiness deadline.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/waitForKubernetesReadinessAsync.ts",
         "line": 55,
@@ -2225,6 +2453,8 @@
     {
       "name": "createReadinessStatus",
       "description": "Map one observation to the resource status returned by the driver.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/waitForKubernetesReadinessAsync.ts",
         "line": 75,
@@ -2234,6 +2464,8 @@
     {
       "name": "createReadinessDiagnostic",
       "description": "Create the first actionable readiness diagnostic for dependency-first failure.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/application/use-cases/waitForKubernetesReadinessAsync.ts",
         "line": 87,
@@ -2243,6 +2475,8 @@
     {
       "name": "createKubernetesDriver",
       "description": "Create the shared Kubernetes workload driver entrypoint.\n\nKubernetes is an implementation dependency for runtime adapters, not a selectable Infra\nprovider. The supplied API port is already authenticated cluster access; the driver adds only\nstandard Kubernetes workload projection and lifecycle semantics.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/composition/createKubernetesDriver.ts",
         "line": 19,
@@ -2252,6 +2486,8 @@
     {
       "name": "areKubernetesResourcesEquivalent",
       "description": "Compare desired and observed Kubernetes resources while ignoring server-owned metadata.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/areKubernetesResourcesEquivalent.ts",
         "line": 4,
@@ -2261,6 +2497,8 @@
     {
       "name": "normalize",
       "description": "Normalize write-only Secret data and recursively order object keys.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/areKubernetesResourcesEquivalent.ts",
         "line": 12,
@@ -2270,6 +2508,8 @@
     {
       "name": "stableSerialize",
       "description": "Serialize plain Kubernetes desired data with stable recursive key ordering.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/areKubernetesResourcesEquivalent.ts",
         "line": 40,
@@ -2279,6 +2519,8 @@
     {
       "name": "createKubernetesDesiredResource",
       "description": "Attach canonical Infra ownership to a standard Kubernetes desired resource.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/createKubernetesDesiredResource.ts",
         "line": 14,
@@ -2288,6 +2530,8 @@
     {
       "name": "createKubernetesIdentity",
       "description": "Create a runtime-owned Infra identity without provider-specific assumptions.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/createKubernetesIdentity.ts",
         "line": 6,
@@ -2297,6 +2541,8 @@
     {
       "name": "getKubernetesOwnershipQuery",
       "description": "Build the narrow ownership selector used for every read and prune operation.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/getKubernetesOwnershipQuery.ts",
         "line": 7,
@@ -2306,6 +2552,8 @@
     {
       "name": "getKubernetesResourceKey",
       "description": "Build a stable comparison key for a Kubernetes resource identity.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/getKubernetesResourceKey.ts",
         "line": 4,
@@ -2315,6 +2563,8 @@
     {
       "name": "getKubernetesResourceReference",
       "description": "Return the immutable Kubernetes identity of a desired or observed resource.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/getKubernetesResourceReference.ts",
         "line": 7,
@@ -2324,6 +2574,8 @@
     {
       "name": "readKubernetesOwnedResource",
       "description": "Read trusted ownership metadata, rejecting resources outside the active Infra identity.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/readKubernetesOwnedResource.ts",
         "line": 10,
@@ -2333,6 +2585,8 @@
     {
       "name": "readDependencies",
       "description": "Decode dependency IDs without trusting arbitrary serialized identity objects.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/readKubernetesOwnedResource.ts",
         "line": 51,
@@ -2342,6 +2596,8 @@
     {
       "name": "sortKubernetesResourcesForRemoval",
       "description": "Sort owned resources deterministically with dependents before their dependencies.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/sortKubernetesResourcesForRemoval.ts",
         "line": 11,
@@ -2351,6 +2607,8 @@
     {
       "name": "compareResourceKeys",
       "description": "Compare owned resources by stable external resource identity.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/sortKubernetesResourcesForRemoval.ts",
         "line": 34,
@@ -2360,6 +2618,8 @@
     {
       "name": "toKubernetesName",
       "description": "Convert an arbitrary stable identifier into a deterministic Kubernetes DNS label.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/toKubernetesName.ts",
         "line": 2,
@@ -2369,6 +2629,8 @@
     {
       "name": "hash",
       "description": "Produce a stable non-cryptographic suffix used only for Kubernetes name uniqueness.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/features/workload-reconciliation/utils/toKubernetesName.ts",
         "line": 16,
@@ -2378,6 +2640,8 @@
     {
       "name": "createCredentialPort",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/infraExecutionContextFixtures.test.ts",
         "line": 4,
@@ -2387,6 +2651,8 @@
     {
       "name": "success",
       "description": "Create a successful command fixture with JSON output.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubectlApi.test.ts",
         "line": 203,
@@ -2396,6 +2662,8 @@
     {
       "name": "createResource",
       "description": "Create one live Kubernetes API fixture with optional server-owned fields.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubectlApi.test.ts",
         "line": 212,
@@ -2405,6 +2673,8 @@
     {
       "name": "withoutStatus",
       "description": "Remove server-owned status fields from a resource fixture.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubectlApi.test.ts",
         "line": 244,
@@ -2414,6 +2684,8 @@
     {
       "name": "labelsInclude",
       "description": "Match label records without dynamic object-property access.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesApi.test.ts",
         "line": 63,
@@ -2423,6 +2695,8 @@
     {
       "name": "materializeStoredSecret",
       "description": "Store write-only Secret values in the shape returned by the Kubernetes API.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesApi.test.ts",
         "line": 75,
@@ -2432,6 +2706,8 @@
     {
       "name": "referencesEqual",
       "description": "Compare resources by standard Kubernetes identity fields.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesApi.test.ts",
         "line": 90,
@@ -2441,6 +2717,8 @@
     {
       "name": "createDependencyRequest",
       "description": "Create two workloads whose second Deployment requires the first to be ready.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDependencyReconciliation.test.ts",
         "line": 72,
@@ -2450,6 +2728,8 @@
     {
       "name": "createExecutionContext",
       "description": "Create one local execution context for dependency reconciliation tests.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDependencyReconciliation.test.ts",
         "line": 91,
@@ -2459,6 +2739,8 @@
     {
       "name": "createRequest",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDriver.test.ts",
         "line": 223,
@@ -2468,6 +2750,8 @@
     {
       "name": "createExecutionContext",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDriver.test.ts",
         "line": 250,
@@ -2477,6 +2761,8 @@
     {
       "name": "createCredentialRequest",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDriver.test.ts",
         "line": 273,
@@ -2486,6 +2772,8 @@
     {
       "name": "createSecretReference",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDriver.test.ts",
         "line": 300,
@@ -2495,6 +2783,8 @@
     {
       "name": "createRetainedDestroyRequest",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesDriver.test.ts",
         "line": 310,
@@ -2504,6 +2794,8 @@
     {
       "name": "createRequest",
       "description": "Create the minimal driver request for one workload projection.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesPublishedPorts.test.ts",
         "line": 27,
@@ -2513,6 +2805,8 @@
     {
       "name": "createRequest",
       "description": "Create one readiness request containing dependency-ordered public persistent workload resources.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesReadiness.test.ts",
         "line": 190,
@@ -2522,6 +2816,8 @@
     {
       "name": "createPendingDeployment",
       "description": "Create one pending live Deployment fixture.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesReadiness.test.ts",
         "line": 217,
@@ -2531,6 +2827,8 @@
     {
       "name": "createReadyDeployment",
       "description": "Create one ready live Deployment fixture.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesReadiness.test.ts",
         "line": 234,
@@ -2540,6 +2838,8 @@
     {
       "name": "createDeploymentReference",
       "description": "Create the matching Deployment reference.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesReadiness.test.ts",
         "line": 242,
@@ -2549,6 +2849,8 @@
     {
       "name": "success",
       "description": "Create one successful command fixture with JSON or preformatted output.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesReadiness.test.ts",
         "line": 252,
@@ -2558,6 +2860,8 @@
     {
       "name": "delayAsync",
       "description": "Wait for the requested deterministic test interval.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesReadiness.test.ts",
         "line": 261,
@@ -2567,6 +2871,8 @@
     {
       "name": "createRequest",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesRetainedPersistenceDeletion.test.ts",
         "line": 35,
@@ -2576,6 +2882,8 @@
     {
       "name": "createExecutionContext",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesRetainedPersistenceDeletion.test.ts",
         "line": 55,
@@ -2585,6 +2893,8 @@
     {
       "name": "createDestroyRequest",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesRetainedPersistenceDeletion.test.ts",
         "line": 73,
@@ -2594,6 +2904,8 @@
     {
       "name": "createVolumeIdentity",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesRetainedPersistenceDeletion.test.ts",
         "line": 84,
@@ -2603,6 +2915,8 @@
     {
       "name": "createTemplateRequest",
       "description": "Create a runtime request covering public and privileged template segments.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesTemplates.test.ts",
         "line": 36,
@@ -2612,6 +2926,8 @@
     {
       "name": "createExecutionContext",
       "description": "Create an execution context whose secret resolver remains outside projections.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesTemplates.test.ts",
         "line": 80,
@@ -2621,6 +2937,8 @@
     {
       "name": "createSecretReference",
       "description": "Create a canonical test secret reference.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesTemplates.test.ts",
         "line": 99,
@@ -2630,6 +2948,8 @@
     {
       "name": "createWorkload",
       "description": "Create a portable persistence fixture with optional image initialization.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesVolumeSeeding.test.ts",
         "line": 61,
@@ -2639,6 +2959,8 @@
     {
       "name": "createExecutionContext",
       "description": "Create the runtime-neutral execution context used by volume projection tests.",
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/kubernetesVolumeSeeding.test.ts",
         "line": 78,

@@ -167,13 +167,13 @@ Source: `src/types/kubernetesDriver.ts:20:1`
 
 ### Members
 
-| Name             | Kind     | Type                                                                                                                    | Required | Description |
-| ---------------- | -------- | ----------------------------------------------------------------------------------------------------------------------- | -------- | ----------- |
-| availableOutputs | property | `readonly InfraOutput[] \| undefined`                                                                                   | no       |             |
-| context          | property | `InfraExecutionContext`                                                                                                 | yes      |             |
-| namespace        | property | `string \| undefined`                                                                                                   | no       |             |
-| ownerAdapter     | property | `"local" \| "hetzner" \| "minikube" \| "k3s" \| "docker-compose" \| "supabase" \| "cerbos" \| "r2" \| "supabase-vault"` | yes      |             |
-| workloads        | property | `readonly InfraWorkloadSpec[]`                                                                                          | yes      |             |
+| Name             | Kind     | Type                                                                                                                                                                                    | Required | Description |
+| ---------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ----------- |
+| availableOutputs | property | `readonly InfraOutput[] \| undefined`                                                                                                                                                   | no       |             |
+| context          | property | `InfraExecutionContext`                                                                                                                                                                 | yes      |             |
+| namespace        | property | `string \| undefined`                                                                                                                                                                   | no       |             |
+| ownerAdapter     | property | `"local" \| "hetzner" \| "ec2" \| "minikube" \| "k3s" \| "docker-compose" \| "supabase" \| "neon" \| "neo4j" \| "neptune" \| "hydradb" \| "cerbos" \| "r2" \| "s3" \| "supabase-vault"` | yes      |             |
+| workloads        | property | `readonly InfraWorkloadSpec[]`                                                                                                                                                          | yes      |             |
 
 ## KubernetesOwnershipQuery
 

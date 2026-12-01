@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>@ankhorage/kubernetes • Paradox</title>
+    <title>Ankhorage Kubernetes • Paradox</title>
     <style>
       :root {
         color-scheme: light;
@@ -184,8 +184,15 @@
     <div class="layout">
       <aside class="sidebar">
         <p class="muted">Generated with Paradox</p>
-        <h1>@ankhorage/kubernetes</h1>
-        <p>Shared Kubernetes workload driver for provider-neutral Ankhorage infrastructure.</p>
+        <h1>Ankhorage Kubernetes</h1>
+        <p>
+          Provides deterministic Kubernetes workload projection and reconciliation behind an
+          authenticated Kubernetes API boundary.
+        </p>
+        <p>
+          Share standard Kubernetes workload lifecycle behavior across runtime adapters without
+          making Kubernetes itself a selectable provider.
+        </p>
         <input id="search" class="search" type="search" placeholder="Search current view" />
         <nav aria-label="Documentation sections">
           <ul class="nav-list">
@@ -592,6 +599,10 @@
             </ul>
           </section>
 
+          <section class="panel">
+            <h2>Policy</h2>
+            <p>No documentation findings.</p>
+          </section>
           <section class="panel">
             <h2>Modules</h2>
             <article class="item" data-search="examples/basic-usage/index.ts dist/index.d.ts">
@@ -1340,9 +1351,10 @@
               <article
                 class="item"
                 id="symbol-createkubectlkubernetesapi"
-                data-search="createKubectlKubernetesApi function src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts Create a concrete Kubernetes API backed by an authenticated kubectl context.&#10;&#10;Commands are executed as argv arrays without a shell. Secret manifests are supplied only on&#10;standard input and are never included in errors or observations. KubectlKubernetesApiOptions KubernetesApi (options: KubectlKubernetesApiOptions) =&gt; KubernetesApi"
+                data-search="createKubectlKubernetesApi  function src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts Create a concrete Kubernetes API backed by an authenticated kubectl context.&#10;&#10;Commands are executed as argv arrays without a shell. Secret manifests are supplied only on&#10;standard input and are never included in errors or observations. KubectlKubernetesApiOptions KubernetesApi (options: KubectlKubernetesApiOptions) =&gt; KubernetesApi"
               >
                 <h4>createKubectlKubernetesApi</h4>
+
                 <p class="muted">
                   function •
                   <code
@@ -1354,6 +1366,7 @@
                   Commands are executed as argv arrays without a shell. Secret manifests are
                   supplied only on standard input and are never included in errors or observations.
                 </p>
+
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
                 <div>
                   <strong>Related symbols:</strong>
@@ -1394,9 +1407,10 @@
               <article
                 class="item"
                 id="symbol-projectkubernetesresourcesasync"
-                data-search="projectKubernetesResourcesAsync function src/features/workload-reconciliation/application/use-cases/projectKubernetesResourcesAsync.ts Project portable workload desired state into deterministic standard Kubernetes resources.&#10;&#10;Resolved secret values are deliberately absent. The projection carries only references for&#10;runtime materialization immediately before apply. KubernetesDriverRequest KubernetesProjection (request: KubernetesDriverRequest) =&gt; Promise&lt;InfraResult&lt;KubernetesProjection&gt;&gt;"
+                data-search="projectKubernetesResourcesAsync  function src/features/workload-reconciliation/application/use-cases/projectKubernetesResourcesAsync.ts Project portable workload desired state into deterministic standard Kubernetes resources.&#10;&#10;Resolved secret values are deliberately absent. The projection carries only references for&#10;runtime materialization immediately before apply. KubernetesDriverRequest KubernetesProjection (request: KubernetesDriverRequest) =&gt; Promise&lt;InfraResult&lt;KubernetesProjection&gt;&gt;"
               >
                 <h4>projectKubernetesResourcesAsync</h4>
+
                 <p class="muted">
                   function •
                   <code
@@ -1408,6 +1422,7 @@
                   resources. Resolved secret values are deliberately absent. The projection carries
                   only references for runtime materialization immediately before apply.
                 </p>
+
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
                 <div>
                   <strong>Related symbols:</strong>
@@ -1450,9 +1465,10 @@
               <article
                 class="item"
                 id="symbol-createkubernetesdriver"
-                data-search="createKubernetesDriver function src/features/workload-reconciliation/composition/createKubernetesDriver.ts Create the shared Kubernetes workload driver entrypoint.&#10;&#10;Kubernetes is an implementation dependency for runtime adapters, not a selectable Infra&#10;provider. The supplied API port is already authenticated cluster access; the driver adds only&#10;standard Kubernetes workload projection and lifecycle semantics. KubernetesDriver KubernetesDriverOptions (options: KubernetesDriverOptions) =&gt; KubernetesDriver"
+                data-search="createKubernetesDriver  function src/features/workload-reconciliation/composition/createKubernetesDriver.ts Create the shared Kubernetes workload driver entrypoint.&#10;&#10;Kubernetes is an implementation dependency for runtime adapters, not a selectable Infra&#10;provider. The supplied API port is already authenticated cluster access; the driver adds only&#10;standard Kubernetes workload projection and lifecycle semantics. KubernetesDriver KubernetesDriverOptions (options: KubernetesDriverOptions) =&gt; KubernetesDriver"
               >
                 <h4>createKubernetesDriver</h4>
+
                 <p class="muted">
                   function •
                   <code
@@ -1465,6 +1481,7 @@
                   The supplied API port is already authenticated cluster access; the driver adds
                   only standard Kubernetes workload projection and lifecycle semantics.
                 </p>
+
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
                 <div>
                   <strong>Related symbols:</strong>
@@ -1503,9 +1520,10 @@
               <article
                 class="item"
                 id="symbol-kubectlkubernetesapi"
-                data-search="KubectlKubernetesApi unknown src/types/kubectl.ts "
+                data-search="KubectlKubernetesApi  unknown src/types/kubectl.ts "
               >
                 <h4>KubectlKubernetesApi</h4>
+
                 <p class="muted">unknown • <code>src/types/kubectl.ts:31:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1514,9 +1532,10 @@
               <article
                 class="item"
                 id="symbol-kubectlkubernetesapioptions"
-                data-search="KubectlKubernetesApiOptions type src/types/kubectl.ts  KubernetesCommandRunner"
+                data-search="KubectlKubernetesApiOptions  type src/types/kubectl.ts  KubernetesCommandRunner"
               >
                 <h4>KubectlKubernetesApiOptions</h4>
+
                 <p class="muted">type • <code>src/types/kubectl.ts:21:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1579,9 +1598,10 @@
               <article
                 class="item"
                 id="symbol-kubernetescommandrequest"
-                data-search="KubernetesCommandRequest type src/types/kubectl.ts "
+                data-search="KubernetesCommandRequest  type src/types/kubectl.ts "
               >
                 <h4>KubernetesCommandRequest</h4>
+
                 <p class="muted">type • <code>src/types/kubectl.ts:3:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1632,9 +1652,10 @@
               <article
                 class="item"
                 id="symbol-kubernetescommandresult"
-                data-search="KubernetesCommandResult type src/types/kubectl.ts "
+                data-search="KubernetesCommandResult  type src/types/kubectl.ts "
               >
                 <h4>KubernetesCommandResult</h4>
+
                 <p class="muted">type • <code>src/types/kubectl.ts:10:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1678,9 +1699,10 @@
               <article
                 class="item"
                 id="symbol-kubernetescommandrunner"
-                data-search="KubernetesCommandRunner type src/types/kubectl.ts  KubernetesCommandRequest KubernetesCommandResult"
+                data-search="KubernetesCommandRunner  type src/types/kubectl.ts  KubernetesCommandRequest KubernetesCommandResult"
               >
                 <h4>KubernetesCommandRunner</h4>
+
                 <p class="muted">type • <code>src/types/kubectl.ts:17:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1724,9 +1746,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesdriver"
-                data-search="KubernetesDriver type src/types/kubernetesDriver.ts  KubernetesDriverRequest KubernetesProjection"
+                data-search="KubernetesDriver  type src/types/kubernetesDriver.ts  KubernetesDriverRequest KubernetesProjection"
               >
                 <h4>KubernetesDriver</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesDriver.ts:29:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1846,9 +1869,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesdriveroptions"
-                data-search="KubernetesDriverOptions type src/types/kubernetesDriver.ts  KubernetesApi"
+                data-search="KubernetesDriverOptions  type src/types/kubernetesDriver.ts  KubernetesApi"
               >
                 <h4>KubernetesDriverOptions</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesDriver.ts:15:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1890,9 +1914,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesdriverrequest"
-                data-search="KubernetesDriverRequest type src/types/kubernetesDriver.ts "
+                data-search="KubernetesDriverRequest  type src/types/kubernetesDriver.ts "
               >
                 <h4>KubernetesDriverRequest</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesDriver.ts:20:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1935,9 +1960,11 @@
                       <td>property</td>
                       <td>
                         <code
-                          >&quot;local&quot; | &quot;hetzner&quot; | &quot;minikube&quot; |
-                          &quot;k3s&quot; | &quot;docker-compose&quot; | &quot;supabase&quot; |
-                          &quot;cerbos&quot; | &quot;r2&quot; | &quot;supabase-vault&quot;</code
+                          >&quot;local&quot; | &quot;hetzner&quot; | &quot;ec2&quot; |
+                          &quot;minikube&quot; | &quot;k3s&quot; | &quot;docker-compose&quot; |
+                          &quot;supabase&quot; | &quot;neon&quot; | &quot;neo4j&quot; |
+                          &quot;neptune&quot; | &quot;hydradb&quot; | &quot;cerbos&quot; |
+                          &quot;r2&quot; | &quot;s3&quot; | &quot;supabase-vault&quot;</code
                         >
                       </td>
                       <td>yes</td>
@@ -1959,9 +1986,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesapi"
-                data-search="KubernetesApi type src/types/kubernetesResources.ts  KubernetesOwnershipQuery KubernetesResource KubernetesResourceObservation KubernetesResourceReference"
+                data-search="KubernetesApi  type src/types/kubernetesResources.ts  KubernetesOwnershipQuery KubernetesResource KubernetesResourceObservation KubernetesResourceReference"
               >
                 <h4>KubernetesApi</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:53:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2053,9 +2081,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesdesiredresource"
-                data-search="KubernetesDesiredResource type src/types/kubernetesResources.ts  KubernetesResource"
+                data-search="KubernetesDesiredResource  type src/types/kubernetesResources.ts  KubernetesResource"
               >
                 <h4>KubernetesDesiredResource</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:73:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2097,9 +2126,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesownershipquery"
-                data-search="KubernetesOwnershipQuery type src/types/kubernetesResources.ts "
+                data-search="KubernetesOwnershipQuery  type src/types/kubernetesResources.ts "
               >
                 <h4>KubernetesOwnershipQuery</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:39:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2143,9 +2173,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesprivilegedreference"
-                data-search="KubernetesPrivilegedReference unknown src/types/kubernetesResources.ts "
+                data-search="KubernetesPrivilegedReference  unknown src/types/kubernetesResources.ts "
               >
                 <h4>KubernetesPrivilegedReference</h4>
+
                 <p class="muted">unknown • <code>src/types/kubernetesResources.ts:9:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2154,9 +2185,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesprojection"
-                data-search="KubernetesProjection type src/types/kubernetesResources.ts  KubernetesDesiredResource KubernetesSecretBinding"
+                data-search="KubernetesProjection  type src/types/kubernetesResources.ts  KubernetesDesiredResource KubernetesSecretBinding"
               >
                 <h4>KubernetesProjection</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:79:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2199,9 +2231,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesresource"
-                data-search="KubernetesResource type src/types/kubernetesResources.ts  KubernetesResourceMetadata"
+                data-search="KubernetesResource  type src/types/kubernetesResources.ts  KubernetesResourceMetadata"
               >
                 <h4>KubernetesResource</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:23:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2273,9 +2306,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesresourcemetadata"
-                data-search="KubernetesResourceMetadata type src/types/kubernetesResources.ts "
+                data-search="KubernetesResourceMetadata  type src/types/kubernetesResources.ts "
               >
                 <h4>KubernetesResourceMetadata</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:16:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2326,9 +2360,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesresourceobservation"
-                data-search="KubernetesResourceObservation type src/types/kubernetesResources.ts "
+                data-search="KubernetesResourceObservation  type src/types/kubernetesResources.ts "
               >
                 <h4>KubernetesResourceObservation</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:45:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2383,9 +2418,10 @@
               <article
                 class="item"
                 id="symbol-kubernetesresourcereference"
-                data-search="KubernetesResourceReference type src/types/kubernetesResources.ts "
+                data-search="KubernetesResourceReference  type src/types/kubernetesResources.ts "
               >
                 <h4>KubernetesResourceReference</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:32:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2436,9 +2472,10 @@
               <article
                 class="item"
                 id="symbol-kubernetessecretbinding"
-                data-search="KubernetesSecretBinding type src/types/kubernetesResources.ts  KubernetesResourceReference KubernetesSecretValueSegment"
+                data-search="KubernetesSecretBinding  type src/types/kubernetesResources.ts  KubernetesResourceReference KubernetesSecretValueSegment"
               >
                 <h4>KubernetesSecretBinding</h4>
+
                 <p class="muted">type • <code>src/types/kubernetesResources.ts:67:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2488,9 +2525,10 @@
               <article
                 class="item"
                 id="symbol-kubernetessecretvaluesegment"
-                data-search="KubernetesSecretValueSegment unknown src/types/kubernetesResources.ts "
+                data-search="KubernetesSecretValueSegment  unknown src/types/kubernetesResources.ts "
               >
                 <h4>KubernetesSecretValueSegment</h4>
+
                 <p class="muted">unknown • <code>src/types/kubernetesResources.ts:12:1</code></p>
 
                 <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -2511,7 +2549,7 @@
               <h3>Architecture overview</h3>
               <p class="muted"><code>diagrams/architecture-overview.mmd</code></p>
               <div class="mermaid">
-                graph TD package__ankhorage_kubernetes[&quot;@ankhorage/kubernetes&quot;]
+                graph TD package__ankhorage_kubernetes[&quot;Ankhorage Kubernetes&quot;]
                 entrypoint_src_index_ts[&quot;src/index.ts&quot;] package__ankhorage_kubernetes
                 --&gt; entrypoint_src_index_ts
                 module_examples_basic_usage_index_ts[&quot;examples/basic-usage/index.ts&quot;]
@@ -2935,7 +2973,7 @@
                 <summary>View Mermaid source</summary>
                 <pre>
 graph TD
-  package__ankhorage_kubernetes[&quot;@ankhorage/kubernetes&quot;]
+  package__ankhorage_kubernetes[&quot;Ankhorage Kubernetes&quot;]
   entrypoint_src_index_ts[&quot;src/index.ts&quot;]
   package__ankhorage_kubernetes --&gt; entrypoint_src_index_ts
   module_examples_basic_usage_index_ts[&quot;examples/basic-usage/index.ts&quot;]
@@ -3958,6 +3996,11 @@ sequenceDiagram
 </pre>
               </details>
             </article>
+          </section>
+          <section class="panel" data-search="donation sponsor support">
+            <h2>Donation</h2>
+            <p>If this project is useful to you, you can support its continued development.</p>
+            <p><a href="https://github.com/sponsors/ankhorage">Support @ankhorage</a></p>
           </section>
         </section>
         <section

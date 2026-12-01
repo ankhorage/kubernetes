@@ -1,9 +1,11 @@
 [
   {
     "name": "createKubectlKubernetesApi",
+    "title": null,
     "description": "Create a concrete Kubernetes API backed by an authenticated kubectl context.\n\nCommands are executed as argv arrays without a shell. Secret manifests are supplied only on\nstandard input and are never included in errors or observations.",
     "isReadme": true,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/workload-reconciliation/adapters/createKubectlKubernetesApi.ts",
     "sourceLocation": {
@@ -33,9 +35,11 @@
   },
   {
     "name": "createKubernetesDriver",
+    "title": null,
     "description": "Create the shared Kubernetes workload driver entrypoint.\n\nKubernetes is an implementation dependency for runtime adapters, not a selectable Infra\nprovider. The supplied API port is already authenticated cluster access; the driver adds only\nstandard Kubernetes workload projection and lifecycle semantics.",
     "isReadme": true,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/workload-reconciliation/composition/createKubernetesDriver.ts",
     "sourceLocation": {
@@ -65,9 +69,11 @@
   },
   {
     "name": "KubectlKubernetesApi",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types/kubectl.ts",
     "sourceLocation": {
@@ -83,9 +89,11 @@
   },
   {
     "name": "KubectlKubernetesApiOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubectl.ts",
     "sourceLocation": {
@@ -137,9 +145,11 @@
   },
   {
     "name": "KubernetesApi",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -196,9 +206,11 @@
   },
   {
     "name": "KubernetesCommandRequest",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubectl.ts",
     "sourceLocation": {
@@ -243,9 +255,11 @@
   },
   {
     "name": "KubernetesCommandResult",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubectl.ts",
     "sourceLocation": {
@@ -283,9 +297,11 @@
   },
   {
     "name": "KubernetesCommandRunner",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubectl.ts",
     "sourceLocation": {
@@ -309,9 +325,11 @@
   },
   {
     "name": "KubernetesDesiredResource",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -342,9 +360,11 @@
   },
   {
     "name": "KubernetesDriver",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesDriver.ts",
     "sourceLocation": {
@@ -417,9 +437,11 @@
   },
   {
     "name": "KubernetesDriverOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesDriver.ts",
     "sourceLocation": {
@@ -450,9 +472,11 @@
   },
   {
     "name": "KubernetesDriverRequest",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesDriver.ts",
     "sourceLocation": {
@@ -488,7 +512,7 @@
       {
         "name": "ownerAdapter",
         "kind": "property",
-        "type": "\"local\" | \"hetzner\" | \"minikube\" | \"k3s\" | \"docker-compose\" | \"supabase\" | \"cerbos\" | \"r2\" | \"supabase-vault\"",
+        "type": "\"local\" | \"hetzner\" | \"ec2\" | \"minikube\" | \"k3s\" | \"docker-compose\" | \"supabase\" | \"neon\" | \"neo4j\" | \"neptune\" | \"hydradb\" | \"cerbos\" | \"r2\" | \"s3\" | \"supabase-vault\"",
         "required": true,
         "description": null
       },
@@ -504,9 +528,11 @@
   },
   {
     "name": "KubernetesOwnershipQuery",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -544,9 +570,11 @@
   },
   {
     "name": "KubernetesPrivilegedReference",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -562,9 +590,11 @@
   },
   {
     "name": "KubernetesProjection",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -595,9 +625,11 @@
   },
   {
     "name": "KubernetesResource",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -656,9 +688,11 @@
   },
   {
     "name": "KubernetesResourceMetadata",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -703,9 +737,11 @@
   },
   {
     "name": "KubernetesResourceObservation",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -743,9 +779,11 @@
   },
   {
     "name": "KubernetesResourceReference",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -790,9 +828,11 @@
   },
   {
     "name": "KubernetesSecretBinding",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -830,9 +870,11 @@
   },
   {
     "name": "KubernetesSecretValueSegment",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types/kubernetesResources.ts",
     "sourceLocation": {
@@ -848,9 +890,11 @@
   },
   {
     "name": "projectKubernetesResourcesAsync",
+    "title": null,
     "description": "Project portable workload desired state into deterministic standard Kubernetes resources.\n\nResolved secret values are deliberately absent. The projection carries only references for\nruntime materialization immediately before apply.",
     "isReadme": true,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/workload-reconciliation/application/use-cases/projectKubernetesResourcesAsync.ts",
     "sourceLocation": {
