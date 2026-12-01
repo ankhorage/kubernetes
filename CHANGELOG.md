@@ -1,5 +1,11 @@
 # @ankhorage/kubernetes
 
+## 0.9.2
+
+### Patch Changes
+
+- 5aae581: Update infrastructure contracts to the current version.
+
 ## 0.9.1
 
 ### Patch Changes
